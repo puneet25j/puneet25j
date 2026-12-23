@@ -1,31 +1,37 @@
-# Hi, I'm Puneet 👋
+<p align="center">
+  <img src="banner.svg" width="100%" alt="Puneet Sharma, ML Engineer: RAG, NLP, Computer Vision. Animated Perlin-noise flow field.">
+</p>
 
-**ML engineer who measures things.** I build RAG systems and deep learning models, and I don't call one done until it has an evaluation set and an error analysis.
+### `puneet@github:~$ cat about.txt`
 
-MS Computer Engineering at **UT Dallas** (GPA 3.90, graduated Dec 2026) · Dallas, TX · open to relocate or remote
+**ML engineer who measures things.** I build RAG systems and deep learning models, and I don't call one done until it has an evaluation set and an error analysis. MS Computer Engineering, UT Dallas (graduated Dec 2026). Looking for entry-level **AI/ML Engineer** and **Data Scientist** roles, **available immediately**, anywhere in the US or remote.
 
-🔎 **Looking for:** entry-level **AI/ML Engineer** and **Data Scientist** roles, available immediately
-📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/puneet-sharma257/)
+<table align="center"><tr>
+  <td width="36%"><img src="portrait.svg" width="100%" alt="Flow-line portrait of Puneet drawing itself"></td>
+  <td width="64%"><img src="info-card.svg" width="100%" alt="neofetch-style card: role, education, focus, stack, location, open to work"></td>
+</tr></table>
 
----
+### `puneet@github:~$ ls ~/projects`
 
-### 🛠️ What I've built
+| | Project | What it does | Proof |
+| :---: | :--- | :--- | :--- |
+| 📚 | **[Footnote](https://github.com/puneet25j/FootNote)** | RAG study assistant over lecture videos and PDFs. Answers cite the exact **timestamp or page**. Whisper, ChromaDB, BGE, Gemma, served with **FastAPI + Docker**. | `100%` citation accuracy · `94%` answer correctness · MRR `0.835` |
+| 🧬 | **[PubMed RCT Classifier](https://github.com/puneet25j/PubMedRCT-Sentence-Classifier)** | Labels each sentence of a medical abstract by role with a 5-stream model: fine-tuned PubMedBERT, char-level BiLSTM, positional features. | `89.0%` test accuracy on 30k sentences · `+3.8` pts over baseline |
+| 🍜 | **[Food-101 Classifier](https://github.com/puneet25j/Food101)** | Fine-tuned EfficientNetB0 on all 101 classes with mixed precision and a tuned `tf.data` pipeline. | `84.97%` accuracy · beats DeepFood (2016) by `7.6` pts |
 
-| Project | What it does | Proof |
-| :--- | :--- | :--- |
-| 📚 **[Footnote](https://github.com/puneet25j/FootNote)** | RAG study assistant: ask about lecture videos and PDF notes, get answers cited to the exact **timestamp or page**. Whisper, ChromaDB, BGE embeddings, Gemma, served with **FastAPI + Docker**. | 100% citation accuracy · 94% answer correctness · MRR 0.835 on a hand-labelled eval set |
-| 🧬 **[PubMed RCT Classifier](https://github.com/puneet25j/PubMedRCT-Sentence-Classifier)** | Labels every sentence of a medical abstract (Background, Methods, Results…) with a 5-stream model: fine-tuned PubMedBERT, char-level BiLSTM and positional features. | **89.0%** test accuracy on 30k sentences · +3.8 pts over baseline |
-| 🍜 **[Food-101 Classifier](https://github.com/puneet25j/Food101)** | Fine-tuned EfficientNetB0 across all 101 food classes with mixed precision and a tuned `tf.data` pipeline. | **84.97%** test accuracy · beats the DeepFood (2016) paper by 7.6 pts |
-| 🌊 **[Perlin Flow](https://github.com/puneet25j/Perlin-Flow)** | A small generative-art tool: Perlin-noise flow-field covers, in the browser or from Python. | Just for fun |
+### `puneet@github:~$ ./now.sh`
 
-### 🧰 Toolbox
+```text
+[deploying]  Footnote API, so anyone can try it from a link
+[open]       entry-level ML / data science roles, starting now
+```
 
-**ML / DL:** PyTorch · TensorFlow · Keras · scikit-learn · Transformers (BERT)
-**LLMs & RAG:** Embeddings · ChromaDB · Gemini API · Whisper · LLM evaluation
-**Data:** Python · Pandas · NumPy · SQL · Apache Spark
-**Shipping:** FastAPI · Docker · Streamlit · Git · React
+### `puneet@github:~$ ./contact.sh`
 
-### 🌱 Right now
+<p>
+  <a href="https://www.linkedin.com/in/puneet-sharma257/"><img src="https://img.shields.io/badge/LinkedIn-puneet--sharma257-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:puneet25j@gmail.com"><img src="https://img.shields.io/badge/Email-puneet25j%40gmail.com-e06c75?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/puneet25j/FootNote"><img src="https://img.shields.io/badge/Flagship-Footnote-9cdef2?style=for-the-badge&logo=github&logoColor=black" alt="Footnote"></a>
+</p>
 
-- Deploying Footnote's API so anyone can try it from a link
-- Working through the job search: if your team needs someone who ships *and* evaluates ML, I'd love to talk
+<sub>Banner and portrait drawn with my own Perlin-noise flow-field tool.</sub>
